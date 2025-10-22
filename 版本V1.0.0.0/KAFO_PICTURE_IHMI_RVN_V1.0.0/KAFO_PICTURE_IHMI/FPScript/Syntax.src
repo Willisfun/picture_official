@@ -1,0 +1,45 @@
+temp = getmacval(40002)
+
+case ARG[0]
+
+when 1
+
+if temp >= 22
+	
+	temp = 21
+	
+else
+	
+	temp +=1
+
+end
+setmacval(40002, temp)
+
+
+
+when 2
+  
+if temp <= 21
+  
+  temp = 22
+
+  else
+    
+    temp -=1
+end
+setmacval(40002, temp)
+
+when 3
+  
+  setmacval(40002, 21)
+ 
+
+when 4
+  
+  setmacval(40002, 22)
+
+end
+
+setmacval(40001, 20)
+sleep(300)
+swscreen(4,300,40001,0,99,0)

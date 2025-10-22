@@ -1,0 +1,15 @@
+"VtsData\RVN_ALARM_SYMBOL.msgxml" TMG000 201 1 0
+"VtsData\RVN_ALARM_comment.msgxml" TMG001 201 1 0
+"VtsData\BM1-Variable-1.msgxml" TMG002 500 1 0
+"VtsData\RVN-FUN_90C.msgxml" TMG003 63 1 0
+"VtsData\RVN-FUN_AC.msgxml" TMG004 63 1 0
+"VtsData\VMC_ALARM_comment.msgxml" TMG005 201 1 0
+"VtsData\VMC_ALARM_SYMBOL.msgxml" TMG006 201 1 0
+"VtsData\VMC_Maintenance Interval (Days).msgxml" TMG007 40 1 0
+"VtsData\HMC_Maintenance Interval (Days).msgxml" TMG008 40 1 0
+"VtsData\RVN_Maintenance Interval (Days).msgxml" TMG009 40 1 0
+"VtsData\HMC_ALARM_comment.msgxml" TMG010 201 1 0
+"VtsData\HMC_ALARM_SYMBOL.msgxml" TMG011 201 1 0
+"VtsData\BM1-Variable-4.msgxml" TMG012 60 1 0
+"VtsData\BM1-Variable-3.msgxml" TMG013 60 1 0
+"VtsData\BM1-Variable-5.msgxml" TMG014 63 1 0

@@ -1,0 +1,9 @@
+p "ALARM_1" 0
+c "ALARM_Button_1" 1
+p "Function_1" 1
+c "Function_C_configuration" 1
+p "Password1" 0
+p "ALARM_2" 0
+p "calculator" 0
+p "Function_AC_MAIN" 0
+c "Function_AC_configuration" 1

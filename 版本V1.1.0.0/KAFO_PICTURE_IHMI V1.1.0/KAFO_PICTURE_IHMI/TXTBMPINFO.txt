@@ -1,0 +1,5 @@
+"VtsData\ARM.bmpxml" IL000 4 269 360 0 0 0
+"VtsData\POT.bmpxml" IL001 2 269 360 0 0 0
+"VtsData\SPINDLE.bmpxml" IL002 2 269 360 0 0 0
+"VtsData\Maintenance.bmpxml" IL003 175 81 74 1 1 0
+"VtsData\SmartOil_picture.bmpxml" IL004 3 325 248 0 0 0

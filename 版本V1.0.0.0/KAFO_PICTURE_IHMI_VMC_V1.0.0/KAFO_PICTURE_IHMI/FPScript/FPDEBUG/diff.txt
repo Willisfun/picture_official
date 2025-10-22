@@ -1,0 +1,20 @@
+Comparing files D:\KAFO_PICTURE_IHMI\FPSCRIPT\FPDEBUG\..\TEMP.SRC and D:\KAFO_PICTURE_IHMI\FPSCRIPT\FPDEBUG\.\FPS0002.SRC
+***** D:\KAFO_PICTURE_IHMI\FPSCRIPT\FPDEBUG\..\TEMP.SRC
+    5:          length = (4+4)*2
+    6:          type=(0x03 << 8 | 0x00)                 
+    7:          param = [ [6755,type,[0]],[6756,type,[0]] ]
+***** D:\KAFO_PICTURE_IHMI\FPSCRIPT\FPDEBUG\.\FPS0002.SRC
+    5:          length = (4+4)*2
+    6:          type=(0x03 << 8 | 0x00)                 # Data type (upper byte: 3 and lower byte: 0)
+    7:          param = [ [6755,type,[0]],[6756,type,[0]] ]
+*****
+
+***** D:\KAFO_PICTURE_IHMI\FPSCRIPT\FPDEBUG\..\TEMP.SRC
+   16:  
+   17:  rescue=>ex
+***** D:\KAFO_PICTURE_IHMI\FPSCRIPT\FPDEBUG\.\FPS0002.SRC
+   16:  
+   17:  
+   18:  rescue=>ex
+*****
+

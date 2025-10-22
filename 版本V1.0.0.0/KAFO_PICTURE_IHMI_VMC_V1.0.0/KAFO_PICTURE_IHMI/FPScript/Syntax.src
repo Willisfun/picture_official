@@ -1,0 +1,61 @@
+temp = getmacval(35012)
+
+case ARG[0]
+
+when 1
+
+
+
+if temp >= 68
+	
+	
+	temp = 51
+	
+else
+	
+	temp +=1
+
+end
+setmacval(35012, temp)
+
+
+when 2
+
+
+if temp <= 51
+	
+	
+	temp = 68
+	
+else
+	
+	temp -=1
+
+end
+	setmacval(35012, temp)
+
+
+when 3
+if temp <  69
+	setmacval(35012, 69)
+	
+
+elsif temp == 69
+	setmacval(35012,70)
+
+
+elsif temp ==70
+
+setmacval(35012,69)
+
+end
+
+when 4
+
+setmacval(35012, 51)
+
+end
+
+sleep(300)
+swscreen(4,300,35011,0,99,0)
+

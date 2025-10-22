@@ -1,0 +1,79 @@
+78
+0000:123.rb:123
+0001:ALARM_history.rb:ALARM_history
+0002:SmartOil_remakeMSG.rb:SmartOil_remakeMSG
+0003:password_1.rb:password_1
+0004:fun_main.rb:fun_main
+0005:Var_-.rb:Var_-
+0006:FUN_90D.rb:FUN_90D
+0007:FUN_AC.rb:FUN_AC
+0008:Var.rb:Var
+0009:Macro ALARM Show.rb:Macro ALARM Show
+0010:MACRO_ALARM.rb:MACRO_ALARM
+0011:FP Background Execut.rb:FP Background Execut
+0012:ALARM_MAIN.rb:ALARM_MAIN
+0013:Manual.rb:Manual
+0015:ALARM_signal_.rb:ALARM_signal_
+0016:ttttts.rb:ttttts
+0019:ALARM_signal_button.rb:ALARM_signal_button
+0020:1.rb:1
+0021:ALARM_signal_MAIN.rb:ALARM_signal_MAIN
+0022:Maintenance_remake.rb:Maintenance_remake
+0023:TS27.rb:TS27
+0024:Maintenance Close.rb:Maintenance Close
+0025:Maintenance Close re.rb:Maintenance Close re
+0030:TOOL_JAM.rb:TOOL_JAM
+0031:Text_ATC.rb:Text_ATC
+0040:MAINT.rb:MAINT
+0046:SmartOil.rb:SmartOil
+0047:SmartOil_Set_name.rb:SmartOil_Set_name
+0048:SmartOil_history.rb:SmartOil_history
+0049:SmartOil_other.rb:SmartOil_other
+0050:SmartOil_button.rb:SmartOil_button
+0051:SmartOil_Youtput.rb:SmartOil_Youtput
+0052:SmartOil_TD_history.rb:SmartOil_TD_history
+0053:SmartOil_test1.rb:SmartOil_test1
+0054:SmartOil_No_Oil.rb:SmartOil_No_Oil
+0055:SmartOil force close.rb:SmartOil force close
+0100:power on time_H.rb:power on time_H
+0101:power on time_M.rb:power on time_M
+0102:OPERATING TIME_H.rb:OPERATING TIME_H
+0103:OPERATING TIME_M.rb:OPERATING TIME_M
+0104:CUTTING TIME_H.rb:CUTTING TIME_H
+0105:CUTTING TIME_M.rb:CUTTING TIME_M
+0106:CYCLE TIME_H.rb:CYCLE TIME_H
+0107:CYCLE TIME_M.rb:CYCLE TIME_M
+0200:calculator.rb:calculator
+0201:calculBuffer.rb:calculBuffer
+0202:calculate_plus.rb:calculate_plus
+0203:calculate_minus.rb:calculate_minus
+0204:calculate_times.rb:calculate_times
+0205:calculate_divide.rb:calculate_divide
+0206:calculateOperator.rb:calculateOperator
+0207:calculateResult.rb:calculateResult
+0208:calculate_reset.rb:calculate_reset
+0209:buffer1_display.rb:buffer1_display
+0210:resultDisplay.rb:resultDisplay
+0211:negetive.rb:negetive
+0212:negetiveSwitch.rb:negetiveSwitch
+0400:dd.rb:dd
+0500:test.rb:test
+0600:Test4.rb:Test4
+0601:test5.rb:test5
+0602:ALARM_Location_text.rb:ALARM_Location_text
+0603:TTTTTT.rb:TTTTTT
+0900:Maintenance.rb:Maintenance
+0901:ALARM Signal Confirm.rb:ALARM Signal Confirm
+0902:ALARM_Button_Lamp.rb:ALARM_Button_Lamp
+0903:Maintenance_Check.rb:Maintenance_Check
+0911:stuck_ATC.rb:stuck_ATC
+0912:MAIN_ATC.rb:MAIN_ATC
+0921:SmartOil_calculate.rb:SmartOil_calculate
+0922:SmartOil_today.rb:SmartOil_today
+0930:ALARM Swicth Ccreen.rb:ALARM Swicth Ccreen
+0987:SS_TEXT.rb:SS_TEXT
+0990:ALARM_Utilization ra.rb:ALARM_Utilization ra
+0991:MAINT_Screen_update.rb:MAINT_Screen_update
+0992:SmartOil_text.rb:SmartOil_text
+0993:SmartOil_history_.rb:SmartOil_history_
+0995:initialize.rb:initialize

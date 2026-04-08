@@ -1,0 +1,4 @@
+Name(Up to 13chars), Type(=BOOL/BYTE/WORD/DWORD/REAL/LREAL/STRING), InitialValue(Numeric type:Numbers up to 15 digits etc./String type:Half-width alphanumeric characters etc), Comment(128 single-byte characters)
+spindle_rate_1,WORD,0,每日主軸平均倍率
+PPath,STRING,C:\Program Files (x86)\FANUC\CNC GUIDE 2\NCGuide_iHMI\FS30i-B\app\iHMI\ManualViewer\,
+Path,STRING,D:\Manual\,

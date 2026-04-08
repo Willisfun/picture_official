@@ -1,0 +1,17 @@
+"VtsData\LOGO.bmpxml" IL000 2 138 42 1 1 0
+"VtsData\24T.bmpxml" IL001 2 55 74 0 0 1
+"VtsData\ARM.bmpxml" IL002 4 269 360 0 0 0
+"VtsData\POT.bmpxml" IL003 2 269 360 0 0 0
+"VtsData\SPINDLE.bmpxml" IL004 2 269 360 0 0 0
+"VtsData\Maintenance.bmpxml" IL005 175 81 74 1 1 0
+"VtsData\SmartOil_picture.bmpxml" IL006 3 325 248 0 0 0
+"VtsData\on_off_switch.bmpxml" IL007 2 25 25 0 0 0
+"VtsData\ONOFF.bmpxml" IL008 2 40 40 0 0 0
+"VtsData\chip_conveyor.bmpxml" IL009 3 236 367 1 0 0
+"VtsData\red_green_light.bmpxml" IL010 2 40 40 0 0 0
+"VtsData\on_off_switch.bmpxml" IL011 2 40 40 0 0 1
+"VtsData\thermometer.bmpxml" IL012 2 100 112 0 0 0
+"VtsData\tool_pattern.bmpxml" IL013 3 80 30 0 0 1
+"VtsData\tool_type.bmpxml" IL014 1 94 178 1 0 0
+"VtsData\process_picture.bmpxml" IL015 12 480 480 1 0 0
+"VtsData\process_condition_picture.bmpxml" IL016 3 300 300 1 1 0

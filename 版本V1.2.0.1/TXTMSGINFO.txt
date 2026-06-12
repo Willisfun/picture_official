@@ -1,0 +1,16 @@
+"VtsData\RVN_ALARM_SYMBOL.msgxml" TMG000 201 1 0
+"VtsData\RVN_ALARM_comment.msgxml" TMG001 201 1 0
+"VtsData\RVN-FUN_90C.msgxml" TMG002 63 1 0
+"VtsData\RVN-FUN_AC.msgxml" TMG003 63 1 0
+"VtsData\VMC_ALARM_comment.msgxml" TMG004 201 1 0
+"VtsData\VMC_ALARM_SYMBOL.msgxml" TMG005 201 1 0
+"VtsData\VMC_Maintenance Interval (Days).msgxml" TMG006 40 1 0
+"VtsData\HMC_Maintenance Interval (Days).msgxml" TMG007 40 1 0
+"VtsData\RVN_Maintenance Interval (Days).msgxml" TMG008 40 1 0
+"VtsData\HMC_ALARM_comment.msgxml" TMG009 201 1 0
+"VtsData\HMC_ALARM_SYMBOL.msgxml" TMG010 201 1 0
+"VtsData\SpindleLoad_setting.msgxml" TMG011 4 1 0
+"VtsData\Tool_Offset_explanation.msgxml" TMG012 44 1 0
+"VtsData\process.msgxml" TMG013 12 1 0
+"VtsData\process_comment.msgxml" TMG014 107 1 0
+"VtsData\Mcode_comment.msgxml" TMG015 250 1 0

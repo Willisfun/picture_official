@@ -1,0 +1,61 @@
+picture\Main\Button1_PLC ALARM_ON.png 100 100 A00IB001.png
+picture\Main\Button1_PLC ALARM_OFF.png 100 100 B00IB001.png
+picture\Main\Button1_MacroALARM_ON.png 100 100 A00IB002.png
+picture\Main\Button1_MacroALARM_OFF.png 100 100 B00IB002.png
+picture\Main\Button_Tool Jam_ON.png 100 100 A00IB003.png
+picture\Main\Button_Tool Jam_OFF.png 100 100 B00IB003.png
+picture\Main\Button3_G300_ON.png 100 100 A00IB004.png
+picture\Main\Button3_G300_OFF.png 100 100 B00IB004.png
+picture\Main\Button4_Calculator_ON.png 100 100 A00IB005.png
+picture\Main\Button4_Calculator_OFF.png 100 100 B00IB005.png
+picture\Main\Button3_TOOL_ON.png 99 100 A00IB006.png
+picture\Main\Button3_TOOL_OFF.png 99 100 B00IB006.png
+picture\Main\Tool_Offset_On.png 100 100 A00IB007.png
+picture\Main\Tool_Offset_Off.png 100 100 B00IB007.png
+picture\Tool Magazine Table\24T\1_Tool Pot.png 55 74 B06IB001.png
+picture\Tool Magazine Table\24T\2_Tool Pot.png 72 85 B06IB002.png
+picture\Tool Magazine Table\24T\3_Tool Pot.png 84 91 B06IB003.png
+picture\Tool Magazine Table\24T\4_Tool Pot.png 91 91 B06IB004.png
+picture\Tool Magazine Table\24T\5_Tool Pot.png 91 84 B06IB005.png
+picture\Tool Magazine Table\24T\6_Tool Pot.png 85 72 B06IB006.png
+picture\Tool Magazine Table\24T\7_Tool Pot.png 74 55 B06IB007.png
+picture\Tool Magazine Table\24T\8_Tool Pot.png 85 72 B06IB008.png
+picture\Tool Magazine Table\24T\9_Tool Pot.png 91 84 B06IB009.png
+picture\Tool Magazine Table\24T\10_Tool Pot.png 91 91 B06IB010.png
+picture\Tool Magazine Table\24T\13_Tool Pot.png 55 74 B06IB011.png
+picture\Tool Magazine Table\24T\12_Tool Pot.png 72 85 B06IB012.png
+picture\Tool Magazine Table\24T\11_Tool Pot.png 84 91 B06IB013.png
+picture\Tool Magazine Table\24T\14_Tool Pot.png 72 85 B06IB014.png
+picture\Tool Magazine Table\24T\15.png 84 91 B06IB015.png
+picture\Tool Magazine Table\24T\16_Tool Pot.png 91 91 B06IB016.png
+picture\Tool Magazine Table\24T\17_Tool Pot.png 91 84 B06IB017.png
+picture\Tool Magazine Table\24T\24_Tool Pot.png 72 85 B06IB018.png
+picture\Tool Magazine Table\24T\23_Tool Pot.png 84 91 B06IB019.png
+picture\Tool Magazine Table\24T\22_Tool Pot.png 91 91 B06IB020.png
+picture\Tool Magazine Table\24T\21_Tool Pot.png 91 84 B06IB021.png
+picture\Tool Magazine Table\24T\19_Tool Pot.png 74 55 B06IB022.png
+picture\Tool Magazine Table\24T\18_Tool Pot.png 85 72 B06IB023.png
+picture\Tool Magazine Table\24T\20_Tool Pot.png 85 72 B06IB024.png
+picture\Tool Magazine Table\Oversize Tool.png 30 41 A0zIB001.png
+picture\Tool Magazine Table\Oversize Tool.png 30 41 A0zIB001.png
+picture\Tool Magazine Table\Normal Tool.png 30 41 A0zIB002.png
+picture\Tool Magazine Table\Normal Tool.png 30 41 A0zIB002.png
+picture\Main\Button2_SmartOil_ON.png 99 100 A1gIB001.png
+picture\Main\Button2_SmartOil_OFF.png 99 100 B1gIB001.png
+picture\Main\Button2_ZDT_ON.png 99 100 A1gIB002.png
+picture\Main\Button2_ZDT_OFF.png 99 100 B1gIB002.png
+picture\Main\Button2_Stop_ON.png 99 100 A1gIB003.png
+picture\Main\Button2_Stop_OFF.png 99 100 B1gIB003.png
+picture\Main\Button2_utilization rate_ON.png 99 100 A1gIB004.png
+picture\Main\Button2_utilization rate_OFF.png 99 100 B1gIB004.png
+picture\Main\Button2_SpindleLoad_ON.png 100 100 A1gIB005.png
+picture\Main\Button2_SpindleLoad_OFF.png 100 100 B1gIB005.png
+picture\Main\right.png 30 33 B1gIB006.png
+picture\Main\Chip curling scheduling_on.png 99 100 A1qIB001.png
+picture\Main\Chip curling scheduling_off.png 99 100 B1qIB001.png
+picture\Main\temp_comp_on.png 99 100 A1qIB002.png
+picture\Main\temp_comp_off.png 99 100 B1qIB002.png
+picture\Main\Tool_Protect_on.png 99 100 A1qIB003.png
+picture\Main\Tool_Protect_off.png 99 100 B1qIB003.png
+picture\Main\left.png 30 33 B1qIB004.png
+picture\Main\coordinate_off.png 99 100 B1qIB005.png

@@ -1,0 +1,30 @@
+"VtsData\RVN_ALARM_comment.msgxml" TMG000 201 1 0
+"VtsData\RVN_ALARM_SYMBOL.msgxml" TMG001 201 1 0
+"VtsData\RVN-FUN_90C.msgxml" TMG002 63 1 0
+"VtsData\RVN_ALARM_symbol.msgxml" TMG003 201 1 0
+"VtsData\RVN-FUN_AC.msgxml" TMG004 63 1 0
+"VtsData\VMC_ALARM_comment.msgxml" TMG005 201 1 0
+"VtsData\VMC_ALARM_SYMBOL.msgxml" TMG006 201 1 0
+"VtsData\VMC_Maintenance Interval (Days).msgxml" TMG007 40 1 0
+"VtsData\HMC_Maintenance Interval (Days).msgxml" TMG008 40 1 0
+"VtsData\RVN_Maintenance Interval (Days).msgxml" TMG009 40 1 0
+"VtsData\HMC_ALARM_comment.msgxml" TMG010 201 1 0
+"VtsData\HMC_ALARM_SYMBOL.msgxml" TMG011 201 1 0
+"VtsData\Macro_Solution.msgxml" TMG012 46 1 0
+"VtsData\SpindleLoad_setting.msgxml" TMG013 4 1 0
+"VtsData\Tool_Offset_explanation.msgxml" TMG014 44 1 0
+"VtsData\process.msgxml" TMG015 12 1 0
+"VtsData\process_comment.msgxml" TMG016 107 1 0
+"VtsData\Mcode_comment.msgxml" TMG017 1000 1 0
+"VtsData\keep_relay_comment.msgxml" TMG018 2000 1 0
+"VtsData\VMC_INNOVA_ALARM_comment.msgxml" TMG019 201 1 0
+"VtsData\VMC_INNOVA_ALARM_SYMBOL.msgxml" TMG020 201 1 0
+"VtsData\timer_accuracy.msgxml" TMG021 7 1 0
+"VtsData\timer_comment.msgxml" TMG022 600 1 0
+"VtsData\RVN_INNOVA_comment.msgxml" TMG023 201 1 0
+"VtsData\RVN_INNOVA_symbol.msgxml" TMG024 201 1 0
+"VtsData\90D_degree.msgxml" TMG025 8 1 0
+"VtsData\90D_page.msgxml" TMG026 8 1 0
+"VtsData\AC_page.msgxml" TMG027 18 1 0
+"VtsData\AC_A.msgxml" TMG028 18 1 0
+"VtsData\AC_C.msgxml" TMG029 18 1 0

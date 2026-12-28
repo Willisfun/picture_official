@@ -1,0 +1,4 @@
+%FANUC PICTURE DEFINE SYMBOL(SYM=1 VAL=2 COM=3 TYP=4)
+kafo_model,"12,0,0",,0
+model,"rdpmc(12,0,0)",,0
+%

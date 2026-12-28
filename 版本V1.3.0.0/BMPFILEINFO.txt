@@ -1,0 +1,38 @@
+picture\Main\Button1_PLC ALARM_ON.png 100 100 A00IB001.png
+picture\Main\Button1_PLC ALARM_OFF.png 100 100 B00IB001.png
+picture\Main\Button1_MacroALARM_ON.png 100 100 A00IB002.png
+picture\Main\Button1_MacroALARM_OFF.png 100 100 B00IB002.png
+picture\Main\Button_Tool Jam_ON.png 100 100 A00IB003.png
+picture\Main\Button_Tool Jam_OFF.png 100 100 B00IB003.png
+picture\Main\Button4_Calculator_ON.png 100 100 A00IB004.png
+picture\Main\Button4_Calculator_OFF.png 100 100 B00IB004.png
+picture\Tool Magazine Table\Oversize Tool.png 30 41 A0wIB001.png
+picture\Tool Magazine Table\Oversize Tool.png 30 41 A0wIB001.png
+picture\Tool Magazine Table\Normal Tool.png 30 41 A0wIB002.png
+picture\Tool Magazine Table\Normal Tool.png 30 41 A0wIB002.png
+picture\chip_conveyor\amplifier.png 26 26 B1dIB001.png
+picture\Main\Button2_SmartOil_ON.png 99 100 A1kIB001.png
+picture\Main\Button2_SmartOil_OFF.png 99 100 B1kIB001.png
+picture\Main\Button2_ZDT_ON.png 99 100 A1kIB002.png
+picture\Main\Button2_ZDT_OFF.png 99 100 B1kIB002.png
+picture\Main\Button2_Stop_ON.png 99 100 A1kIB003.png
+picture\Main\Button2_Stop_OFF.png 99 100 B1kIB003.png
+picture\Main\Button2_utilization rate_ON.png 99 100 A1kIB004.png
+picture\Main\Button2_utilization rate_OFF.png 99 100 B1kIB004.png
+picture\Main\Button2_SpindleLoad_ON.png 100 100 A1kIB005.png
+picture\Main\Button2_SpindleLoad_OFF.png 100 100 B1kIB005.png
+picture\Main\right.png 30 33 B1kIB006.png
+picture\Main\Button3_TOOL_ON.png 99 100 A1lIB001.png
+picture\Main\Button3_TOOL_OFF.png 99 100 B1lIB001.png
+picture\Main\Tool_Offset_On.png 100 100 A1lIB002.png
+picture\Main\Tool_Offset_Off.png 100 100 B1lIB002.png
+picture\Main\Button3_G300_ON.png 100 100 A1lIB003.png
+picture\Main\Button3_G300_OFF.png 100 100 B1lIB003.png
+picture\Main\Chip curling scheduling_on.png 99 100 A1vIB001.png
+picture\Main\Chip curling scheduling_off.png 99 100 B1vIB001.png
+picture\Main\temp_comp_on.png 99 100 A1vIB002.png
+picture\Main\temp_comp_off.png 99 100 B1vIB002.png
+picture\Main\Tool_Protect_on.png 99 100 A1vIB003.png
+picture\Main\Tool_Protect_off.png 99 100 B1vIB003.png
+picture\Main\left.png 30 33 B1vIB004.png
+picture\Main\coordinate_off.png 99 100 B1vIB005.png

@@ -1,0 +1,78 @@
+temp = getmacval(30012)
+
+case ARG[0]
+
+when 1
+
+
+
+if temp >= 68
+	
+	
+	temp = 51
+	
+else
+	
+	temp +=1
+
+end
+setmacval(30012, temp)
+
+
+when 2
+
+
+if temp <= 51
+	
+	
+	temp = 68
+	
+else
+	
+	temp -=1
+
+end
+	setmacval(30012, temp)
+
+
+when 3
+if temp <  69
+	setmacval(30012, 69)
+	
+
+elsif temp == 69
+	setmacval(30012,70)
+
+
+elsif temp ==70
+
+setmacval(30012,69)
+
+end
+
+when 4
+
+setmacval(30012, 51)
+
+
+
+when 5
+	if getmacval(30012) == 71
+		setmacval(30011, 30)
+		setmacval(30012, 40)
+		setmacval(30013, 73)
+	elsif getmacval(30012).between?(51, 68)
+		setmacval(30011, 30)
+		setmacval(30012, 31)
+		setmacval(30013, 73)
+	elsif getmacval(30012).between?(69, 70)
+		setmacval(30011, 30)
+		setmacval(30012, 39)
+		setmacval(30013, 73)
+	end
+
+when 6
+	setmacval(30012, 71)
+end
+sleep(300)
+swscreen(4,300,30011,71,99,0)
